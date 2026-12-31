@@ -291,10 +291,8 @@
   <div class="ambient-glow glow-purple" aria-hidden="true"></div>
   <div class="ambient-glow glow-gold" aria-hidden="true"></div>
 
-  <!-- Pemutar Musik Aesthetic -->
+  <!-- Pemutar Musik Romantis (Instrumen Web Audio) -->
   <aside id="musicPlayer" class="music-player glass-panel" aria-label="Pemutar Musik">
-    <audio id="bgAudio" src="the-night-is-still-young.mp3" preload="metadata" loop></audio>
-
     <div class="player-top">
       <div class="player-art" aria-hidden="true">
         <div class="vinyl-disc">
@@ -303,8 +301,12 @@
       </div>
 
       <div class="player-meta">
-        <p class="track-title">The Night Is Still Young</p>
-        <p class="track-artist">Nicki Minaj</p>
+        <p class="track-title">Midnight in New York</p>
+        <p class="track-artist">Instrumen Romantis 2027</p>
+        <p id="playerStatus" class="player-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="playerStatusText">Siap Diputar</span>
+        </p>
       </div>
 
       <div id="equalizer" class="equalizer" aria-hidden="true">
@@ -314,23 +316,23 @@
 
     <div class="player-controls">
       <button
-        id="playPauseBtn"
-        class="player-ctrl-btn play-pause-btn"
+        id="playBtn"
+        class="player-ctrl-btn play-btn"
         type="button"
-        aria-label="Putar atau jeda lagu"
+        aria-label="Putar musik romantis"
       >
-        <span id="playPauseIcon" aria-hidden="true">▶</span>
-        <span id="playPauseLabel">Play</span>
+        <span aria-hidden="true">▶</span>
+        <span>Play</span>
       </button>
 
       <button
-        id="musicToggle"
-        class="player-ctrl-btn on-off-btn"
+        id="pauseBtn"
+        class="player-ctrl-btn pause-btn"
         type="button"
-        aria-label="Nyalakan atau matikan musik"
-        aria-pressed="false"
+        aria-label="Jeda musik"
       >
-        <span id="musicLabel">Musik: OFF</span>
+        <span aria-hidden="true">⏸</span>
+        <span>Pause</span>
       </button>
     </div>
 
@@ -341,15 +343,13 @@
         class="volume-slider"
         type="range"
         min="0"
-        max="1"
-        step="0.01"
-        value="0.7"
+        max="100"
+        step="1"
+        value="70"
         aria-label="Atur volume musik"
       />
       <span id="volumeValue" class="volume-value">70%</span>
     </div>
-
-    <p id="audioStatus" class="audio-status hidden"></p>
   </aside>
 
   <!-- HALAMAN PEMBUKA -->
